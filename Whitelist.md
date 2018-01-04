@@ -1,6 +1,6 @@
 A whitelist can be implemented by adding a passthru response policy zone.
 
-Add the whitelist zone before the AdBlock zone to the BIND options and specify `policy passthro` for this zone.
+Add the whitelist zone before the AdBlock zone to the BIND options and specify `policy passthru` for this zone.
 ```
 // For AdBlock
 response-policy {
