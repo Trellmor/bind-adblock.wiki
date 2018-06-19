@@ -4,7 +4,7 @@ Add the whitelist zone before the AdBlock zone to the BIND options and specify `
 ```
 // For AdBlock
 response-policy {
-	zone "rpz-whitelist.examle.com" policy passthru;
+	zone "rpz-whitelist.example.com" policy passthru;
 	zone "rpz.example.com";
 };
 ```
